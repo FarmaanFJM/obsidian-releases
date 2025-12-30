@@ -18933,5 +18933,12 @@
     "author": "Eddie Blundell",
     "description": "Add timestamps to entries under dated headers for lab notebook style logging.",
     "repo": "eddie/obsidian-time-log"
+  },
+  {
+    "id": "scheduler",
+    "name": "Scheduler",
+    "author": "Farmaan",
+    "description": "Interactive weekly scheduler with color-coded items and monthly task lists.",
+    "repo": "FarmaanFJM/obsidian-plugin-scheduler"
   }
 ]
